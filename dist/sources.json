@@ -1,20 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30 18:08:54",
+  "updatedAt": "2026-12-01 00:11:37",
   "count": 14,
   "sources": [
-    {
-      "id": "www-jiujiudongman-com",
-      "name": "www.jiujiudongman.com",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://www.jiujiudongman.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
-    },
     {
       "id": "www-7sefun-top",
       "name": "七色番动漫视频网",
@@ -47,171 +35,16 @@
       }
     },
     {
-      "id": "www-dudulu-moe",
-      "name": "嘟嘟噜二次元理想乡 (dudulu.moe)",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://dudulu.moe/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://dudulu.moe/search?q={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "div.group.flex.flex-col.justify-between.overflow-hidden.rounded-xl.border.bg-white.shadow-2xs.transition-all.duration-300",
-        "title": "a@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "div.inline-flex.items-center.gap-1",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
-      "id": "www-fqdm-cc",
-      "name": "番茄动漫 二次元的异世界之旅",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.fqdm.cc/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.fqdm.cc/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "div.module-card-item-info",
-        "title": ".module-card-item-title@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "div.module-play-list-content.module-play-list-larger",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
-      "id": "www-dcc3-com",
-      "name": "MX动漫",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.dcc3.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.dcc3.com/search?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "h3",
-        "title": "a@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "div.playlist",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
-      "id": "www-agedm-io",
-      "name": "AGE动漫",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.agedm.io/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": false,
-      "search": {
-        "url": "https://www.agedm.io/search?query={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "div.card.cata_video_item.py-4",
-        "title": ".card-title@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "button.nav-link@text",
-        "episodeLists": "ul.video_detail_episode",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
+      "id": "www-jiujiudongman-com",
+      "name": "www.jiujiudongman.com",
       "type": "maccms_json",
       "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "apiUrl": "https://www.jiujiudongman.com/api.php/provide/vod/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": false
-    },
-    {
-      "id": "www-jcydm1-com",
-      "name": "囧次元",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.jcydm1.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
+      "verifySsl": true
     },
     {
       "id": "omofun-in",
@@ -307,47 +140,35 @@
       }
     },
     {
-      "id": "www-dmghg1-com",
-      "name": "动漫共和国",
+      "id": "www-dudulu-moe",
+      "name": "嘟嘟噜二次元理想乡 (dudulu.moe)",
       "type": "html_css",
       "enabled": true,
-      "baseUrl": "https://www.dmghg1.com/",
+      "baseUrl": "https://dudulu.moe/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
       "verifySsl": true,
       "search": {
-        "url": "https://www.dmghg1.com/index.php/vod/search.html?wd={keyword}",
+        "url": "https://dudulu.moe/search?q={keyword}",
         "method": "GET",
         "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
+        "list": "div.group.flex.flex-col.justify-between.overflow-hidden.rounded-xl.border.bg-white.shadow-2xs.transition-all.duration-300",
+        "title": "a@text",
         "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
+        "cover": "img@data-src|data-original|src"
       },
       "detail": {
         "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
+        "episodeLists": "div.inline-flex.items-center.gap-1",
         "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
       },
       "stream": {
         "strategy": "webview_sniff"
       }
-    },
-    {
-      "id": "www-yhak-cc",
-      "name": "www.yhak.cc",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
     },
     {
       "id": "www-dmgh4-cc",
@@ -379,6 +200,185 @@
       "stream": {
         "strategy": "webview_sniff"
       }
+    },
+    {
+      "id": "www-dcc3-com",
+      "name": "MX动漫",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.880nnn.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.880nnn.com/search?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "h3",
+        "title": "a@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": "div.playlist",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-jcydm1-com",
+      "name": "囧次元",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.jcydm1.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-agedm-io",
+      "name": "AGE动漫",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.agedm.io/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": false,
+      "search": {
+        "url": "https://www.agedm.io/search?query={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "div.card.cata_video_item.py-4",
+        "title": ".card-title@text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "button.nav-link@text",
+        "episodeLists": "ul.video_detail_episode",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-fqdm-cc",
+      "name": "番茄动漫 二次元的异世界之旅",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.fqdm.cc/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": false,
+      "search": {
+        "url": "https://www.fqdm.cc/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "div.module-card-item-info",
+        "title": ".module-card-item-title@text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": "div.module-play-list-content.module-play-list-larger",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-yhak-cc",
+      "name": "www.yhak.cc",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
+    },
+    {
+      "id": "www-dmghg1-com",
+      "name": "动漫共和国",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.dmghg1.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.dmghg1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
     }
   ]
 }
