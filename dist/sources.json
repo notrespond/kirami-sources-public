@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01 06:08:52",
+  "updatedAt": "2026-12-01 12:11:15",
   "count": 14,
   "sources": [
+    {
+      "id": "www-jiujiudongman-com",
+      "name": "www.jiujiudongman.com",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://www.jiujiudongman.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
+    },
     {
       "id": "www-7sefun-top",
       "name": "七色番动漫视频网",
@@ -33,18 +45,6 @@
       "stream": {
         "strategy": "webview_sniff"
       }
-    },
-    {
-      "id": "www-jiujiudongman-com",
-      "name": "www.jiujiudongman.com",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://www.jiujiudongman.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
     },
     {
       "id": "www-dmmiku-com",
@@ -78,18 +78,6 @@
       }
     },
     {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
-    },
-    {
       "id": "www-fqdm-cc",
       "name": "番茄动漫 二次元的异世界之旅",
       "type": "html_css",
@@ -121,28 +109,28 @@
       }
     },
     {
-      "id": "www-dudulu-moe",
-      "name": "嘟嘟噜二次元理想乡 (dudulu.moe)",
+      "id": "gugu-fan",
+      "name": "日本动漫索引大全",
       "type": "html_css",
       "enabled": true,
-      "baseUrl": "https://dudulu.moe/",
+      "baseUrl": "https://gugu.fan/anime",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
       "verifySsl": true,
       "search": {
-        "url": "https://dudulu.moe/search?q={keyword}",
+        "url": "https://gugu.fan/search?q={keyword}",
         "method": "GET",
         "postBody": null,
-        "list": "div.group.flex.flex-col.justify-between.overflow-hidden.rounded-xl.border.bg-white.shadow-2xs.transition-all.duration-300",
+        "list": "article.schedule-card.search-result-card",
         "title": "a@text",
         "detailUrl": "a@href",
         "cover": "img@data-src|data-original|src"
       },
       "detail": {
         "roadTabs": "",
-        "episodeLists": "div.inline-flex.items-center.gap-1",
+        "episodeLists": "div.detail-play-card.p-space-lg.rounded-2xl.bg-surface-container-lowest.flex.flex-col.justify-between.gap-gutter",
         "episodeItem": "a",
         "episodeTitle": "@text",
         "episodeUrl": "@href"
@@ -177,6 +165,37 @@
         "episodeItem": "a",
         "episodeTitle": "css@text",
         "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-dudulu-moe",
+      "name": "嘟嘟噜二次元理想乡 (dudulu.moe)",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://dudulu.moe/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://dudulu.moe/search?q={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "div.group.flex.flex-col.justify-between.overflow-hidden.rounded-xl.border.bg-white.shadow-2xs.transition-all.duration-300",
+        "title": "a@text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": "div.inline-flex.items-center.gap-1",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
       },
       "stream": {
         "strategy": "webview_sniff"
@@ -245,37 +264,6 @@
       }
     },
     {
-      "id": "gugu-fan",
-      "name": "日本动漫索引大全",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://gugu.fan/anime",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://gugu.fan/search?q={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "article.schedule-card.search-result-card",
-        "title": "a@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "div.detail-play-card.p-space-lg.rounded-2xl.bg-surface-container-lowest.flex.flex-col.justify-between.gap-gutter",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-agedm-io",
       "name": "AGE动漫",
       "type": "html_css",
@@ -307,35 +295,16 @@
       }
     },
     {
-      "id": "www-dmgh4-cc",
-      "name": "动漫共和国官网",
-      "type": "html_css",
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
+      "type": "maccms_json",
       "enabled": true,
-      "baseUrl": "https://www.dmgha.cc/",
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.dmgha.cc/index.php/search/index?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
+      "verifySsl": true
     },
     {
       "id": "www-dmghg1-com",
@@ -379,6 +348,37 @@
       },
       "adFilter": [],
       "verifySsl": true
+    },
+    {
+      "id": "www-dmgh4-cc",
+      "name": "动漫共和国官网",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.dmgha.cc/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.dmgha.cc/index.php/search/index?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
     }
   ]
 }
