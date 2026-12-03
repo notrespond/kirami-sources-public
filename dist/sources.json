@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03 12:18:25",
-  "count": 14,
+  "updatedAt": "2026-12-03 18:20:13",
+  "count": 15,
   "sources": [
     {
       "id": "www-7sefun-top",
@@ -264,6 +264,49 @@
       }
     },
     {
+      "id": "www-jcydm1-com",
+      "name": "囧次元",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.jcydm1.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": false
+    },
+    {
       "id": "www-dcc3-com",
       "name": "MX动漫",
       "type": "html_css",
@@ -307,28 +350,28 @@
       "verifySsl": true
     },
     {
-      "id": "www-dmghg1-com",
-      "name": "动漫共和国",
+      "id": "www-gpjda-com",
+      "name": "萌道动漫",
       "type": "html_css",
       "enabled": true,
-      "baseUrl": "https://www.dmghg1.com/",
+      "baseUrl": "https://www.gpjda.com/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
       "verifySsl": true,
       "search": {
-        "url": "https://www.dmghg1.com/index.php/vod/search.html?wd={keyword}",
+        "url": "https://www.gpjda.com/index.php/vod/search.html?wd={keyword}",
         "method": "GET",
         "postBody": null,
-        "list": ".module-card-item",
+        "list": ".stui-vodlist li",
         "title": "css@title|text",
         "detailUrl": "a@href",
         "cover": "img@data-original|data-src|src"
       },
       "detail": {
         "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
+        "episodeLists": ".stui-content__playlist",
         "episodeItem": "a",
         "episodeTitle": "css@text",
         "episodeUrl": "css@href"
@@ -336,18 +379,6 @@
       "stream": {
         "strategy": "webview_sniff"
       }
-    },
-    {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": false
     },
     {
       "id": "www-fqdm-cc",
@@ -359,7 +390,7 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": false,
+      "verifySsl": true,
       "search": {
         "url": "https://www.fqdm.cc/index.php/vod/search.html?wd={keyword}",
         "method": "GET",
