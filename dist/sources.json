@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03 06:13:51",
-  "count": 15,
+  "updatedAt": "2026-12-03 12:18:25",
+  "count": 14,
   "sources": [
     {
       "id": "www-7sefun-top",
@@ -33,6 +33,18 @@
       "stream": {
         "strategy": "webview_sniff"
       }
+    },
+    {
+      "id": "www-jiujiudongman-com",
+      "name": "www.jiujiudongman.com",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://www.jiujiudongman.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
     },
     {
       "id": "www-dmmiku-com",
@@ -97,18 +109,6 @@
       }
     },
     {
-      "id": "www-jiujiudongman-com",
-      "name": "www.jiujiudongman.com",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://www.jiujiudongman.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
-    },
-    {
       "id": "gugu-fan",
       "name": "日本动漫索引大全",
       "type": "html_css",
@@ -171,37 +171,6 @@
       }
     },
     {
-      "id": "www-agedm-io",
-      "name": "AGE动漫",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.agedm.io/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": false,
-      "search": {
-        "url": "https://www.agedm.io/search?query={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "div.card.cata_video_item.py-4",
-        "title": ".card-title@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "button.nav-link@text",
-        "episodeLists": "ul.video_detail_episode",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-fcte-cc",
       "name": "风车动漫",
       "type": "html_css",
@@ -233,31 +202,31 @@
       }
     },
     {
-      "id": "www-jcydm1-com",
-      "name": "囧次元",
+      "id": "www-agedm-io",
+      "name": "AGE动漫",
       "type": "html_css",
       "enabled": true,
-      "baseUrl": "https://www.jcydm1.com/",
+      "baseUrl": "https://www.agedm.io/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true,
+      "verifySsl": false,
       "search": {
-        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
+        "url": "https://www.agedm.io/search?query={keyword}",
         "method": "GET",
         "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
+        "list": "div.card.cata_video_item.py-4",
+        "title": ".card-title@text",
         "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
+        "cover": "img@data-src|data-original|src"
       },
       "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
+        "roadTabs": "button.nav-link@text",
+        "episodeLists": "ul.video_detail_episode",
         "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
       },
       "stream": {
         "strategy": "webview_sniff"
@@ -295,30 +264,6 @@
       }
     },
     {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
-    },
-    {
-      "id": "www-yhak-cc",
-      "name": "www.yhak.cc",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
-    },
-    {
       "id": "www-dcc3-com",
       "name": "MX动漫",
       "type": "html_css",
@@ -348,6 +293,18 @@
       "stream": {
         "strategy": "webview_sniff"
       }
+    },
+    {
+      "id": "www-yhak-cc",
+      "name": "www.yhak.cc",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
     },
     {
       "id": "www-dmghg1-com",
@@ -381,6 +338,18 @@
       }
     },
     {
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": false
+    },
+    {
       "id": "www-fqdm-cc",
       "name": "番茄动漫 二次元的异世界之旅",
       "type": "html_css",
@@ -390,7 +359,7 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true,
+      "verifySsl": false,
       "search": {
         "url": "https://www.fqdm.cc/index.php/vod/search.html?wd={keyword}",
         "method": "GET",
