@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04 12:15:43",
-  "count": 13,
+  "updatedAt": "2026-12-04 18:16:16",
+  "count": 15,
   "sources": [
     {
       "id": "www-7sefun-top",
@@ -264,6 +264,37 @@
       }
     },
     {
+      "id": "www-jcydm1-com",
+      "name": "囧次元",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.jcydm1.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
       "id": "api-ffzyapi-com",
       "name": "非凡资源",
       "type": "maccms_json",
@@ -276,6 +307,37 @@
       "verifySsl": false
     },
     {
+      "id": "www-dcc3-com",
+      "name": "MX动漫",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.880nnn.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.880nnn.com/search?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "h3",
+        "title": "a@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": "div.playlist",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
       "id": "www-yhak-cc",
       "name": "www.yhak.cc",
       "type": "maccms_json",
@@ -286,37 +348,6 @@
       },
       "adFilter": [],
       "verifySsl": true
-    },
-    {
-      "id": "www-conveyerail-com",
-      "name": "风之动漫",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.conveyerail.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.conveyerail.com/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".fed-list-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".myui-content__list",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
     },
     {
       "id": "www-fqdm-cc",
@@ -344,6 +375,37 @@
         "episodeItem": "a",
         "episodeTitle": "@text",
         "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-conveyerail-com",
+      "name": "风之动漫",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.conveyerail.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.conveyerail.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".fed-list-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".myui-content__list",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
       },
       "stream": {
         "strategy": "webview_sniff"
