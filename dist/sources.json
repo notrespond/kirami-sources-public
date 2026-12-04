@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04 06:13:41",
-  "count": 16,
+  "updatedAt": "2026-12-04 12:15:43",
+  "count": 13,
   "sources": [
     {
       "id": "www-7sefun-top",
@@ -109,37 +109,6 @@
       }
     },
     {
-      "id": "omofun-in",
-      "name": "OmoFun动漫视频网",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://omofun.in/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://omofun.in/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "gugu-fan",
       "name": "日本动漫索引大全",
       "type": "html_css",
@@ -165,6 +134,37 @@
         "episodeItem": "a",
         "episodeTitle": "@text",
         "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "omofun-in",
+      "name": "OmoFun动漫视频网",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://omofun.in/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://omofun.in/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
       },
       "stream": {
         "strategy": "webview_sniff"
@@ -264,37 +264,6 @@
       }
     },
     {
-      "id": "www-jcydm1-com",
-      "name": "囧次元",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.jcydm1.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "api-ffzyapi-com",
       "name": "非凡资源",
       "type": "maccms_json",
@@ -307,37 +276,6 @@
       "verifySsl": false
     },
     {
-      "id": "www-dcc3-com",
-      "name": "MX动漫",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.880nnn.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.880nnn.com/search?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "h3",
-        "title": "a@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "div.playlist",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-yhak-cc",
       "name": "www.yhak.cc",
       "type": "maccms_json",
@@ -348,37 +286,6 @@
       },
       "adFilter": [],
       "verifySsl": true
-    },
-    {
-      "id": "www-dmghg1-com",
-      "name": "动漫共和国",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.dmghg1.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.dmghg1.com/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
     },
     {
       "id": "www-conveyerail-com",
@@ -421,7 +328,7 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true,
+      "verifySsl": false,
       "search": {
         "url": "https://www.fqdm.cc/index.php/vod/search.html?wd={keyword}",
         "method": "GET",
