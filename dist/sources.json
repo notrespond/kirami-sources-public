@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07 00:22:04",
-  "count": 16,
+  "updatedAt": "2026-12-07 06:22:13",
+  "count": 17,
   "sources": [
     {
       "id": "www-7sefun-top",
@@ -140,37 +140,6 @@
       }
     },
     {
-      "id": "gugu-fan",
-      "name": "日本动漫索引大全",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://gugu.fan/anime",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://gugu.fan/search?q={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "article.schedule-card.search-result-card",
-        "title": "a@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "div.detail-play-card.p-space-lg.rounded-2xl.bg-surface-container-lowest.flex.flex-col.justify-between.gap-gutter",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-fcte-cc",
       "name": "风车动漫",
       "type": "html_css",
@@ -193,6 +162,37 @@
       "detail": {
         "roadTabs": "",
         "episodeLists": "section.detail-section.detail-playlist.reveal-on-scroll",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "gugu-fan",
+      "name": "日本动漫索引大全",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://gugu.fan/anime",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://gugu.fan/search?q={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "article.schedule-card.search-result-card",
+        "title": "a@text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": "div.detail-play-card.p-space-lg.rounded-2xl.bg-surface-container-lowest.flex.flex-col.justify-between.gap-gutter",
         "episodeItem": "a",
         "episodeTitle": "@text",
         "episodeUrl": "@href"
@@ -276,16 +276,35 @@
       "verifySsl": true
     },
     {
-      "id": "www-yhak-cc",
-      "name": "www.yhak.cc",
-      "type": "maccms_json",
+      "id": "www-jcydm1-com",
+      "name": "囧次元",
+      "type": "html_css",
       "enabled": true,
-      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
+      "baseUrl": "https://www.jcydm1.com/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
     },
     {
       "id": "www-dcc3-com",
@@ -350,35 +369,28 @@
       }
     },
     {
-      "id": "www-dmghg1-com",
-      "name": "动漫共和国",
-      "type": "html_css",
+      "id": "www-yhak-cc",
+      "name": "www.yhak.cc",
+      "type": "maccms_json",
       "enabled": true,
-      "baseUrl": "https://www.dmghg1.com/",
+      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.dmghg1.com/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
+      "verifySsl": true
+    },
+    {
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
+      "adFilter": [],
+      "verifySsl": true
     },
     {
       "id": "www-fqdm-cc",
@@ -412,17 +424,35 @@
       }
     },
     {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
-      "type": "maccms_json",
+      "id": "www-dmghg1-com",
+      "name": "动漫共和国",
+      "type": "html_css",
       "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "baseUrl": "https://www.dmghg1.com/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": false,
-      "stale": true
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.dmghg1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
     }
   ]
 }
