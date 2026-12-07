@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07 12:28:06",
+  "updatedAt": "2026-12-07 18:31:00",
   "count": 14,
   "sources": [
     {
@@ -78,37 +78,6 @@
       }
     },
     {
-      "id": "omofun-in",
-      "name": "OmoFun动漫视频网",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://omofun.in/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://omofun.in/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-dudulu-moe",
       "name": "嘟嘟噜二次元理想乡 (dudulu.moe)",
       "type": "html_css",
@@ -165,6 +134,37 @@
         "episodeItem": "a",
         "episodeTitle": "@text",
         "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "omofun-in",
+      "name": "OmoFun动漫视频网",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://omofun.in/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://omofun.in/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
       },
       "stream": {
         "strategy": "webview_sniff"
@@ -264,6 +264,30 @@
       }
     },
     {
+      "id": "www-bixud-com",
+      "name": "www.bixud.com",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://www.bixud.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
+    },
+    {
+      "id": "www-yhak-cc",
+      "name": "www.yhak.cc",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true
+    },
+    {
       "id": "www-dcc3-com",
       "name": "MX动漫",
       "type": "html_css",
@@ -295,28 +319,16 @@
       }
     },
     {
-      "id": "www-yhak-cc",
-      "name": "www.yhak.cc",
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
       "type": "maccms_json",
       "enabled": true,
-      "apiUrl": "https://www.yhak.cc/api.php/provide/vod/",
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true
-    },
-    {
-      "id": "www-bixud-com",
-      "name": "www.bixud.com",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://www.bixud.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true
+      "verifySsl": false
     },
     {
       "id": "www-fqdm-cc",
@@ -347,19 +359,7 @@
       },
       "stream": {
         "strategy": "webview_sniff"
-      }
-    },
-    {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
-      "type": "maccms_json",
-      "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
-      "adFilter": [],
-      "verifySsl": false,
       "stale": true
     }
   ]
