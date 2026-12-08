@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08 06:25:01",
-  "count": 15,
+  "updatedAt": "2026-12-08 12:28:35",
+  "count": 16,
   "sources": [
     {
       "id": "www-7sefun-top",
@@ -109,37 +109,6 @@
       }
     },
     {
-      "id": "www-fcte-cc",
-      "name": "风车动漫",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.fcte.cc/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.fcte.cc/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": "article.search-result-card.reveal-on-scroll",
-        "title": ".search-result-name@text",
-        "detailUrl": "a@href",
-        "cover": "img@data-src|data-original|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": "section.detail-section.detail-playlist.reveal-on-scroll",
-        "episodeItem": "a",
-        "episodeTitle": "@text",
-        "episodeUrl": "@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-dudulu-moe",
       "name": "嘟嘟噜二次元理想乡 (dudulu.moe)",
       "type": "html_css",
@@ -162,6 +131,37 @@
       "detail": {
         "roadTabs": "",
         "episodeLists": "div.inline-flex.items-center.gap-1",
+        "episodeItem": "a",
+        "episodeTitle": "@text",
+        "episodeUrl": "@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
+    },
+    {
+      "id": "www-fcte-cc",
+      "name": "风车动漫",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.fcte.cc/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.fcte.cc/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": "article.search-result-card.reveal-on-scroll",
+        "title": ".search-result-name@text",
+        "detailUrl": "a@href",
+        "cover": "img@data-src|data-original|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": "section.detail-section.detail-playlist.reveal-on-scroll",
         "episodeItem": "a",
         "episodeTitle": "@text",
         "episodeUrl": "@href"
@@ -233,37 +233,6 @@
       }
     },
     {
-      "id": "www-jcydm1-com",
-      "name": "囧次元",
-      "type": "html_css",
-      "enabled": true,
-      "baseUrl": "https://www.jcydm1.com/",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "adFilter": [],
-      "verifySsl": true,
-      "search": {
-        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
-        "method": "GET",
-        "postBody": null,
-        "list": ".module-card-item",
-        "title": "css@title|text",
-        "detailUrl": "a@href",
-        "cover": "img@data-original|data-src|src"
-      },
-      "detail": {
-        "roadTabs": "",
-        "episodeLists": ".module-play-list-content",
-        "episodeItem": "a",
-        "episodeTitle": "css@text",
-        "episodeUrl": "css@href"
-      },
-      "stream": {
-        "strategy": "webview_sniff"
-      }
-    },
-    {
       "id": "www-sz-sunshine-com",
       "name": "樱花动漫",
       "type": "html_css",
@@ -295,16 +264,35 @@
       }
     },
     {
-      "id": "www-bixud-com",
-      "name": "www.bixud.com",
-      "type": "maccms_json",
+      "id": "www-jcydm1-com",
+      "name": "囧次元",
+      "type": "html_css",
       "enabled": true,
-      "apiUrl": "https://www.bixud.com/api.php/provide/vod/",
+      "baseUrl": "https://www.jcydm1.com/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
       "adFilter": [],
-      "verifySsl": true
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.jcydm1.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".module-card-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".module-play-list-content",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
     },
     {
       "id": "www-dcc3-com",
@@ -338,11 +326,11 @@
       }
     },
     {
-      "id": "api-ffzyapi-com",
-      "name": "非凡资源",
+      "id": "www-bixud-com",
+      "name": "www.bixud.com",
       "type": "maccms_json",
       "enabled": true,
-      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "apiUrl": "https://www.bixud.com/api.php/provide/vod/",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -360,6 +348,49 @@
       },
       "adFilter": [],
       "verifySsl": true
+    },
+    {
+      "id": "api-ffzyapi-com",
+      "name": "非凡资源",
+      "type": "maccms_json",
+      "enabled": true,
+      "apiUrl": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": false
+    },
+    {
+      "id": "www-conveyerail-com",
+      "name": "风之动漫",
+      "type": "html_css",
+      "enabled": true,
+      "baseUrl": "https://www.conveyerail.com/",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "adFilter": [],
+      "verifySsl": true,
+      "search": {
+        "url": "https://www.conveyerail.com/index.php/vod/search.html?wd={keyword}",
+        "method": "GET",
+        "postBody": null,
+        "list": ".fed-list-item",
+        "title": "css@title|text",
+        "detailUrl": "a@href",
+        "cover": "img@data-original|data-src|src"
+      },
+      "detail": {
+        "roadTabs": "",
+        "episodeLists": ".myui-content__list",
+        "episodeItem": "a",
+        "episodeTitle": "css@text",
+        "episodeUrl": "css@href"
+      },
+      "stream": {
+        "strategy": "webview_sniff"
+      }
     },
     {
       "id": "www-fqdm-cc",
@@ -390,8 +421,7 @@
       },
       "stream": {
         "strategy": "webview_sniff"
-      },
-      "stale": true
+      }
     }
   ]
 }
